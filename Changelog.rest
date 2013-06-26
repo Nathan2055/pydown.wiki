@@ -1,0 +1,39 @@
+Changelog
+=========
+v1.3
+-------------
+* All of the code now exists in seperate files
+* Fixed the wrappers, ``import pydown`` and ``python -m pydown`` should work fine now
+* Added library file which contains three working download functions
+* Added a file called pydown.pyc which contains the fully compiled single-file command line interface for easy redistribution
+* Added a ``debug.py`` file which contains the old functions and old interface in one file, will be removed in the future
+
+v1.2.2
+-------------
+* Updated README
+* Fixed issues is the ``setup.py`` file
+
+v1.2.1
+-------------
+* Updated ``setup.py``, the install now requires ``setuptools`` or ``distribute`` but also now includes a Python Egg
+
+v1.2
+-------------
+* Added downloading functions, will document in a few days, for now I've commented the code in the source
+* Removed unused code files to clean distro
+
+v1.1
+-------------
+* The main script has been completely rewritten, it now collects all of the info it needs and THEN works on the download
+* The package has been revamped, it will now execute properly when called
+* Two unused code files, ``natfun.py`` and ``oldCode.py``, have been added to the package (they contain some unused functions and the pre 1.1 code, respectively)
+* Implemented new packaging structure which began development back in 1.0.1
+
+v1.0.1
+-------------
+* Updated documentation to remove old mentions of the working name "pyget" and generally clean it up
+* Added gzip package, planned to become the only distributed package
+
+v1.0.0
+-------------
+* Initial release
