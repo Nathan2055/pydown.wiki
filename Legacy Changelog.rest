@@ -1,5 +1,7 @@
 Changelog
 =========
+This is the changelog for all versions prior to us moving to GitHub Releases. Newer changelogs may be found [here](https://github.com/Nathan2055/pydown/releases).
+
 v1.4
 -------------
 * All of the code now exists in separate files
