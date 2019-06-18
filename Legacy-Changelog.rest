@@ -42,3 +42,15 @@ v1.0.1
 v1.0.0
 -------------
 * Initial release
+
+
+1.4 changelog from releases
+This release works out most of the bugs that kept preventing pydown from working:
+- All of the code now exists in separate files
+- Add the function library, see `https://github.com/Nathan2055/pydown/wiki/Functions <https://github.com/Nathan2055/pydown/wiki/Functions>`_
+- Fixed the wrappers, `import pydown` and `python -m pydown` should work fine now
+- Added a `debug.py` file which contains the old functions and old interface in one file, will be removed in the future
+
+Changelogs for versions prior to this one have been archived [here](https://github.com/Nathan2055/pydown/wiki/Legacy-Changelog).
+
+
